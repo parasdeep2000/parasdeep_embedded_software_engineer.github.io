@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parasdeep Singh | Embedded Software Engineer</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    line-height:1.6;
+}
+
+header{
+    background:#111827;
+    padding:20px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+header h3{
+    color:#38bdf8;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:3rem;
+    color:#38bdf8;
+}
+
+.hero p{
+    max-width:700px;
+    margin:20px 0;
+    font-size:1.1rem;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 24px;
+    background:#38bdf8;
+    color:black;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+section{
+    padding:70px 10%;
+}
+
+h2{
+    color:#38bdf8;
+    margin-bottom:20px;
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.skill{
+    background:#1e293b;
+    padding:10px 15px;
+    border-radius:20px;
+    border:1px solid #334155;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    color:#38bdf8;
+    margin-bottom:10px;
+}
+
+.contact p{
+    margin:10px 0;
+}
+
+.contact a{
+    color:#38bdf8;
+    text-decoration:none;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111827;
+}
+
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+    }
+
+    nav{
+        margin-top:10px;
+    }
+
+    nav a{
+        margin:0 10px;
+    }
+
+    .hero h1{
+        font-size:2rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h3>Parasdeep Singh</h3>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <h1>Embedded Firmware Engineer</h1>
+
+    <p>
+        Embedded Software Engineer with 3+ years of experience in IoT
+        Firmware Development, Embedded Linux, Linux Device Drivers,
+        RTOS-based applications, communication protocols, and industrial
+        automation systems.
+    </p>
+
+    <a href="#projects" class="btn">View Projects</a>
+
+</section>
+
+<section id="about">
+
+    <h2>About Me</h2>
+
+    <p>
+        I am an Embedded Software Engineer with hands-on experience in IoT
+        firmware development, Embedded Linux, RTOS-based application
+        development, Linux kernel programming, communication protocols,
+        and industrial device integration.
+
+        I have worked extensively with ESP32, FreeRTOS, UART, RS485,
+        MQTT, TCP/IP networking, and Linux-based embedded systems.
+
+        My primary interests include Embedded Linux, Linux Device Drivers,
+        Yocto, Raspberry Pi, ThreadX, and low-level firmware development.
+    </p>
+
+</section>
+
+<section id="projects">
+
+    <h2>Projects</h2>
+
+    <div class="projects">
+
+        <div class="card">
+            <h3>Linux UART Driver for RS485 Devices</h3>
+
+            <p>
+                Developed a Linux kernel module with ProcFS interface
+                for RS485 communication on Raspberry Pi.
+                Implemented UART data reception and transmission,
+                user-space communication, debugging, and testing.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>ESP32 IoT Monitoring System</h3>
+
+            <p>
+                Developed firmware for ESP32-based IoT devices with MQTT,
+                sensor integration, UART communication, cloud connectivity,
+                and real-time data monitoring.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>FreeRTOS Multitasking Application</h3>
+
+            <p>
+                Developed an ESP32 application using FreeRTOS tasks,
+                queues, semaphores, event groups, and software timers.
+                Implemented inter-task communication and real-time
+                event handling.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Embedded Linux Learning Lab</h3>
+
+            <p>
+                Built a personal Embedded Linux environment using
+                Raspberry Pi, Linux kernel modules, shell scripting,
+                Yocto Project, and device driver development.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="skills">
+
+    <h2>Technical Skills</h2>
+
+    <div class="skills">
+
+        <span class="skill">C</span>
+        <span class="skill">C++</span>
+        <span class="skill">Linux</span>
+        <span class="skill">Embedded Linux</span>
+        <span class="skill">Linux Device Drivers</span>
+        <span class="skill">Kernel Modules</span>
+        <span class="skill">Yocto</span>
+        <span class="skill">FreeRTOS</span>
+        <span class="skill">ThreadX</span>
+        <span class="skill">ESP32</span>
+        <span class="skill">Raspberry Pi</span>
+        <span class="skill">UART</span>
+        <span class="skill">RS232</span>
+        <span class="skill">RS485</span>
+        <span class="skill">SPI</span>
+        <span class="skill">I2C</span>
+        <span class="skill">MQTT</span>
+        <span class="skill">TCP/IP</span>
+        <span class="skill">Shell Scripting</span>
+        <span class="skill">Git</span>
+        <span class="skill">WSL</span>
+
+    </div>
+
+</section>
+
+<section id="contact" class="contact">
+
+    <h2>Contact</h2>
+
+    <p>📧 Email: sparasdeep2000@gmail.com</p>
+
+    <p>📱 Phone: +91 9877634480</p>
+
+    <p>
+        🔗 LinkedIn:
+        <a href="https://linkedin.com/in/your-profile" target="_blank">
+            linkedin.com/in/your-profile
+        </a>
+    </p>
+
+    <p>
+        💻 GitHub:
+        <a href="https://github.com/your-profile" target="_blank">
+            github.com/your-profile
+        </a>
+    </p>
+
+</section>
+
+<footer>
+    <p>© 2026 Parasdeep Singh | Embedded Linux & IoT Firmware Engineer</p>
+</footer>
+
+</body>
+</html>
